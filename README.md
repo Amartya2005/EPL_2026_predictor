@@ -1,5 +1,7 @@
 # ⚽ EPL 2025-26 Analytics Dashboard
 
+**Live dashboard:** https://epl-2026-predictor.vercel.app
+
 > A full-stack, team-level analytics platform for the English Premier League 2025-26 season — built as a production-style upgrade of a small leakage-free ML project into a 10-page Streamlit application.
 
 **380 verified matches · 20 teams · 3 trained classifiers · a real chronological Elo system · honest model reporting, no fabricated numbers.**
